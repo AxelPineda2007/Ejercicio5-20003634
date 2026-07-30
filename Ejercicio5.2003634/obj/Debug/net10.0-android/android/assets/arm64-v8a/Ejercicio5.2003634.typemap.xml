@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Ejercicio5.2003634" mvid="bc35dc3ea21a475281d9ed557b18d438">
+  <java-to-managed>
+    <entry java-name="crc6471e188e1aa53d99f/MainActivity" managed-name="Ejercicio5._2003634.MainActivity, Ejercicio5.2003634" managed-type-token-id="33554442" />
+    <entry java-name="crc6471e188e1aa53d99f/MainApplication" managed-name="Ejercicio5._2003634.MainApplication, Ejercicio5.2003634" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6471e188e1aa53d99f/MainActivity" managed-name="Ejercicio5._2003634.MainActivity, Ejercicio5.2003634" managed-type-token-id="33554442" />
+    <entry java-name="crc6471e188e1aa53d99f/MainApplication" managed-name="Ejercicio5._2003634.MainApplication, Ejercicio5.2003634" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>
